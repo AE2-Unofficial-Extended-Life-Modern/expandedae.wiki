@@ -1,0 +1,8 @@
+- [[Home]]
+  - Items
+    - [[Pattern Provider Upgrade]]
+  - Blocks
+    - [[Expanded Pattern Provider]]
+  - Upgrades
+    - [[Hyper-Acceleration Card]]
+    - [[Job Auto-Complete Card]]
