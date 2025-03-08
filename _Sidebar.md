@@ -4,5 +4,4 @@
   - Blocks
     - [[Expanded Pattern Provider]]
   - Upgrades
-    - [[Hyper-Acceleration Card]]
     - [[Job Auto-Complete Card]]
