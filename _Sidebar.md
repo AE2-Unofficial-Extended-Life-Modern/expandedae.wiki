@@ -6,3 +6,6 @@
   - Upgrades
     - [[Job Auto-Complete Card]]
   - QoL Features
+    - [[Crafting Amount]]
+    - [[Pattern Provider]]
+    - [[Pattern Encoding Terminal]]
