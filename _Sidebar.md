@@ -5,3 +5,4 @@
     - [[Expanded Pattern Provider]]
   - Upgrades
     - [[Job Auto-Complete Card]]
+  - QoL Features
